@@ -94,6 +94,7 @@ const ESTABELECIMENTOS = [
     endereco: "Rua Eraclides Alves Gouveia",
     logo: "img/estabelecimentos/roxito-acai-burguer.png",
     mapa: "https://maps.app.goo.gl/22jPHDeb76j8jCmv9",
+    usarCoordenadas: true,
     lat: -23.93174,
     lng: -52.4972199
   },
@@ -104,6 +105,7 @@ const ESTABELECIMENTOS = [
     endereco: "Av. Paraná, 382",
     logo: "img/estabelecimentos/thiago-lanches.png",
     mapa: "https://maps.app.goo.gl/Lpypa1rExBttCNkR6",
+    usarCoordenadas: true,
     lat: -23.929878,
     lng: -52.489077
   },
@@ -156,6 +158,7 @@ const ESTABELECIMENTOS = [
     endereco: "Av. Presidente Vargas, 390",
     logo: "img/estabelecimentos/ki-delicia.png",
     mapa: "https://maps.app.goo.gl/jE4UKfAAWRFUwK1E8",
+    usarCoordenadas: true,
     lat: -23.934449,
     lng: -52.497564
   },
@@ -166,6 +169,7 @@ const ESTABELECIMENTOS = [
     endereco: "Rua Duque de Caxias, 151",
     logo: "img/estabelecimentos/sabor-caseiro.png",
     mapa: "https://maps.app.goo.gl/3wYvEXvXnUshATT36",
+    usarCoordenadas: true,
     lat: -23.9287993,
     lng: -52.4997605
   },
