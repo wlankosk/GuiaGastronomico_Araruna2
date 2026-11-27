@@ -5,7 +5,6 @@
    vêm de css/tema.css.
    ========================================================= */
 
-.mapa-contagem { margin: -4px 0 12px; color: var(--cor-texto-suave); font-size: 0.9375rem; }
 .mapa-chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding-block: 2px; margin-bottom: 12px; }
 .mapa-chips::-webkit-scrollbar { display: none; }
 

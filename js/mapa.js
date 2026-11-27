@@ -25,7 +25,6 @@
 
   const erroEl = document.getElementById("mapaErro");
   const chipsEl = document.getElementById("mapaChips");
-  const contagemEl = document.getElementById("contagemMapa");
   const notaEl = document.getElementById("mapaNota");
 
   const janelaEl = document.getElementById("mapaJanela");
@@ -162,8 +161,6 @@
       pontos.push([est.lat, est.lng]);
     });
 
-    contagemEl.textContent =
-      lista.length === 1 ? "1 estabelecimento no mapa" : `${lista.length} estabelecimentos no mapa`;
 
     if (pontos.length > 1) mapa.fitBounds(pontos, { padding: [40, 40], maxZoom: 17 });
     else mapa.setView(pontos[0], 16);
@@ -221,7 +218,6 @@
       setTimeout(() => mapa.invalidateSize(), 0); // o mapa estava escondido
     }).catch(() => {
       erroEl.hidden = false;
-      contagemEl.textContent = `${comPino().length} estabelecimentos`;
     });
   };
 })();
