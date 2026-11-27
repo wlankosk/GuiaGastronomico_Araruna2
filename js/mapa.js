@@ -193,6 +193,13 @@
     }).bindPopup(caixa).addTo(mapa);
 
     camada = L.layerGroup().addTo(mapa);
+
+    // se a largura da caixa mudar depois (barra de rolagem, girar o celular), o mapa se ajusta
+    if (window.ResizeObserver) {
+      new ResizeObserver(() => mapa.invalidateSize()).observe(document.getElementById("mapa"));
+    } else {
+      window.addEventListener("resize", () => mapa.invalidateSize());
+    }
   }
 
   function mostrarNota() {

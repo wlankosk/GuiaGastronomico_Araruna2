@@ -27,13 +27,14 @@
 .mapa-chip[aria-pressed="true"] { background: var(--cor-texto); color: var(--cor-fundo); }
 .mapa-chip:focus-visible { outline: 3px solid var(--cor-destaque-forte); outline-offset: 2px; }
 
-.mapa-area { position: relative; background: var(--cor-escura); }
+.mapa-area { position: relative; background: var(--cor-mapa-fundo); }
 .mapa {
   height: calc(100vh - 260px);
   height: calc(100dvh - 260px);
   min-height: 420px;
-  background: var(--cor-escura);
+  background: var(--cor-mapa-fundo);
 }
+.mapa.leaflet-container { background: var(--cor-mapa-fundo); }
 .mapa .leaflet-tile-pane { filter: invert(1) grayscale(1) brightness(0.95) contrast(1.15); opacity: 0.72; }
 .mapa-aviso { padding: 24px 16px; color: var(--cor-claro); font-size: 1.125rem; }
 .mapa-nota { padding-block: 12px 4px; color: var(--cor-texto-suave); font-size: 0.9375rem; }
